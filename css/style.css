@@ -1,0 +1,15 @@
+* {
+font-family: Calibri, Arial, Helvetica, sans-serif;
+}
+
+table, th, td {
+  border: 1px solid black;
+  border-collapse: collapse;
+  padding: 5px;
+}
+
+th {
+  background-color: lightgray;
+}
+
+#avatar img { max-width: 160px; border-radius: 8px; }
